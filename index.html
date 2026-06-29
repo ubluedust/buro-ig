@@ -1,0 +1,3053 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Гражданская Инженерия — бюро исследований городского пространства
+    </title>
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Бюро исследований Гражданская Инженерия — социологические исследования городского пространства и сообществ. Соучаствующее проектирование, мастер-планы, стратегии развития территорий в Москве и России."
+    />
+    <meta
+      name="keywords"
+      content="социологические исследования, городское пространство, соучаствующее проектирование, мастер-план, развитие территорий, урбанистика, городские сообщества, исследования города"
+    />
+    <meta name="author" content="Бюро Гражданская Инженерия" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://buro-gi.ru/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://buro-gi.ru/" />
+    <meta
+      property="og:title"
+      content="Гражданская Инженерия — бюро исследований городского пространства"
+    />
+    <meta
+      property="og:description"
+      content="Социологические исследования городского пространства и сообществ. Соучаствующее проектирование, мастер-планы, стратегии развития территорий."
+    />
+    <meta
+      property="og:image"
+      content="https://buro-gi.ru/assets/og-image.jpg"
+    />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:site_name" content="Гражданская Инженерия" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://buro-gi.ru/" />
+    <meta
+      name="twitter:title"
+      content="Гражданская Инженерия — бюро исследований"
+    />
+    <meta
+      name="twitter:description"
+      content="Социологические исследования городского пространства и сообществ."
+    />
+    <meta
+      name="twitter:image"
+      content="https://buro-gi.ru/assets/og-image.jpg"
+    />
+
+    <!-- Structured Data - Organization -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Гражданская Инженерия",
+        "alternateName": "Бюро исследований Гражданская Инженерия",
+        "url": "https://buro-gi.ru",
+        "logo": "https://buro-gi.ru/assets/logo-typewrite.png",
+        "description": "Бюро исследований, специализирующееся на социологических методах работы с городским пространством и городскими сообществами",
+        "email": "buro.gi@civitology.ru",
+        "telephone": "+7 926 862 4079",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Москва",
+          "addressCountry": "RU"
+        },
+        "sameAs": ["https://vk.com/grazhdan_inz", "https://t.me/grazhdan_inz"],
+        "serviceType": [
+          "Социологические исследования",
+          "Соучаствующее проектирование",
+          "Разработка мастер-планов",
+          "Стратегии развития территорий"
+        ]
+      }
+    </script>
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3Cpath d='M2 22 L8 14 L14 22 L20 10 L26 18 L30 14' stroke='%231a5a5f' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+
+    <!-- Preconnect для быстрой загрузки шрифтов -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- DNS prefetch для внешних ресурсов -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+
+    <!-- Preload критических изображений -->
+    <link rel="preload" as="image" href="assets/logo-typewrite.png" />
+    <link rel="preload" as="image" href="assets/background-grid.png" />
+
+    <!-- Шрифты с display=swap для быстрого рендера -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @font-face {
+        font-family: "Nimbus Mono";
+        src: local("Nimbus Mono PS"), local("Nimbus Mono"), local("NimbusMono");
+        font-weight: normal;
+        font-style: normal;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --color-teal: #1a5a5f;
+        --color-orange: #e8a54b;
+        --color-white: #f5f5f5;
+        --color-gray: #9cb8b8;
+        --color-light: #c8dede;
+
+        /* MD3 Motion */
+        --md-ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+        --md-ease-emphasized-decelerate: cubic-bezier(0.05, 0.7, 0.1, 1);
+        --md-ease-emphasized-accelerate: cubic-bezier(0.3, 0, 0.8, 0.15);
+        --md-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+        --md-duration-short: 150ms;
+        --md-duration-medium: 250ms;
+        --md-duration-long: 400ms;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+      }
+
+      body {
+        font-family: "Montserrat", sans-serif;
+        background-color: var(--color-teal);
+        min-height: 100vh;
+        overflow-x: hidden;
+        position: relative;
+        width: 100%;
+      }
+
+      /* Navigation */
+      .nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        padding: 20px 80px;
+        display: flex;
+        justify-content: flex-end;
+        pointer-events: none;
+      }
+
+      .nav__list {
+        display: flex;
+        gap: 40px;
+        list-style: none;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        padding: 16px 32px;
+        border-radius: 40px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        pointer-events: auto;
+      }
+
+      .nav__link {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: var(--color-teal);
+        text-decoration: none;
+        position: relative;
+        transition: all var(--md-duration-medium) var(--md-ease-emphasized);
+        display: inline-block;
+      }
+
+      .nav__link::after {
+        content: "";
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background: var(--color-orange);
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform var(--md-duration-medium)
+          var(--md-ease-emphasized);
+      }
+
+      .nav__link:hover {
+        color: var(--color-orange);
+      }
+
+      .nav__link:hover::after {
+        transform: scaleX(1);
+        transform-origin: left;
+      }
+
+      .nav__link:active {
+        transform: scale(1.1);
+      }
+
+      /* Mobile burger button */
+      .nav__burger {
+        display: none;
+        width: 48px;
+        height: 48px;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        pointer-events: auto;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        position: relative;
+        z-index: 1001;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        transition: all var(--md-duration-medium) var(--md-ease-emphasized);
+      }
+
+      .nav__burger:active {
+        transform: scale(0.9);
+      }
+
+      .nav__burger-line {
+        width: 20px;
+        height: 2px;
+        background: var(--color-teal);
+        border-radius: 2px;
+        transition: all var(--md-duration-medium) var(--md-ease-emphasized);
+      }
+
+      .nav__burger.active .nav__burger-line:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+      }
+
+      .nav__burger.active .nav__burger-line:nth-child(2) {
+        opacity: 0;
+        transform: scaleX(0);
+      }
+
+      .nav__burger.active .nav__burger-line:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -5px);
+      }
+
+      /* Mobile menu overlay */
+      .nav__overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.5);
+        opacity: 0;
+        visibility: hidden;
+        transition: all var(--md-duration-medium) var(--md-ease-emphasized);
+        z-index: 999;
+      }
+
+      .nav__overlay.active {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      /* Mobile menu panel */
+      .nav__mobile-menu {
+        display: none;
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 280px;
+        max-width: 80vw;
+        background: #ffffff;
+        z-index: 1000;
+        transform: translateX(100%);
+        transition: transform var(--md-duration-long) var(--md-ease-emphasized);
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
+        padding: 100px 40px 40px;
+      }
+
+      .nav__mobile-menu.active {
+        transform: translateX(0);
+      }
+
+      .nav__mobile-close {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--color-teal);
+        border-radius: 50%;
+        transition: all var(--md-duration-medium) var(--md-ease-emphasized);
+      }
+
+      .nav__mobile-close:hover {
+        background: rgba(26, 90, 95, 0.1);
+      }
+
+      .nav__mobile-close:active {
+        transform: scale(0.95);
+      }
+
+      .nav__mobile-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+
+      .nav__mobile-link {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--color-teal);
+        text-decoration: none;
+        display: block;
+        padding: 20px 0;
+        border-bottom: 1px solid rgba(26, 90, 95, 0.1);
+        transition: all var(--md-duration-medium) var(--md-ease-emphasized);
+        position: relative;
+      }
+
+      .nav__mobile-link:last-child {
+        border-bottom: none;
+      }
+
+      .nav__mobile-link::before {
+        content: "";
+        position: absolute;
+        left: -20px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 4px;
+        height: 0;
+        background: var(--color-orange);
+        border-radius: 2px;
+        transition: height var(--md-duration-medium) var(--md-ease-emphasized);
+      }
+
+      .nav__mobile-link:hover {
+        color: var(--color-orange);
+        padding-left: 15px;
+      }
+
+      .nav__mobile-link:hover::before {
+        height: 30px;
+      }
+
+      .nav__mobile-link:active {
+        transform: scale(1.05);
+      }
+
+      @media (max-width: 1024px) {
+        .nav {
+          padding: 15px 50px;
+        }
+
+        .nav__list {
+          gap: 30px;
+          padding: 14px 28px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .nav {
+          padding: 15px 20px;
+          justify-content: flex-end;
+        }
+
+        .nav__list {
+          display: none;
+        }
+
+        .nav__burger {
+          display: flex;
+        }
+
+        .nav__overlay {
+          display: block;
+        }
+
+        .nav__mobile-menu {
+          display: block;
+        }
+      }
+
+      /* Back to Top Button */
+      .back-to-top {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        width: 56px;
+        height: 56px;
+        background: var(--color-teal);
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 999;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(20px);
+        transition: all var(--md-duration-medium) var(--md-ease-emphasized);
+        box-shadow: 0 4px 15px rgba(26, 90, 95, 0.3);
+      }
+
+      .back-to-top.visible {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .back-to-top:hover {
+        background: var(--color-orange);
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(232, 165, 75, 0.4);
+      }
+
+      .back-to-top:active {
+        transform: scale(0.9);
+      }
+
+      .back-to-top svg {
+        width: 24px;
+        height: 24px;
+        color: #ffffff;
+        transition: transform var(--md-duration-short) var(--md-ease-standard);
+      }
+
+      .back-to-top:hover svg {
+        transform: translateY(-2px);
+      }
+
+      @media (max-width: 768px) {
+        .back-to-top {
+          width: 48px;
+          height: 48px;
+          bottom: 20px;
+          right: 20px;
+        }
+
+        .back-to-top svg {
+          width: 20px;
+          height: 20px;
+        }
+      }
+
+      .hero {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 60px 80px 60px 120px;
+        overflow: hidden;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+          );
+        background-size: 15px 15px;
+        pointer-events: none;
+      }
+
+      .logo {
+        position: relative;
+        z-index: 1;
+      }
+
+      .title {
+        font-family: "Nimbus Mono", "Nimbus Mono PS", "Courier New", monospace;
+        font-size: clamp(3.45rem, 9.2vw, 7.5rem);
+        font-weight: 400;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        margin-bottom: 10px;
+      }
+
+      .title-line {
+        display: block;
+      }
+
+      .text-orange {
+        color: var(--color-orange);
+      }
+
+      .text-white {
+        color: var(--color-white);
+      }
+
+      .text-gray {
+        color: var(--color-gray);
+      }
+
+      .text-light {
+        color: var(--color-light);
+      }
+
+      .subtitle {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(1.2rem, 2.5vw, 1.75rem);
+        font-weight: 400;
+        color: var(--color-white);
+        margin-top: 8px;
+        letter-spacing: 0.02em;
+      }
+
+      .hero__tagline {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(1.4rem, 3vw, 2.2rem);
+        font-weight: 400;
+        color: var(--color-white);
+        margin-top: 100px;
+        letter-spacing: 0.01em;
+        opacity: 0;
+        animation: fadeIn 1.5s ease-out 0.5s forwards;
+        line-height: 1.3;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .decals {
+        position: absolute;
+        bottom: 40px;
+        right: 40px;
+        width: 450px;
+        height: auto;
+        z-index: 1;
+        opacity: 0.9;
+      }
+
+      @media (max-width: 1024px) {
+        .hero {
+          padding: 40px 50px;
+        }
+
+        .decals {
+          width: 300px;
+          bottom: 30px;
+          right: 30px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .hero {
+          padding: 30px;
+          justify-content: flex-start;
+          padding-top: 80px;
+        }
+
+        .decals {
+          width: 200px;
+          bottom: 20px;
+          right: 20px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .hero {
+          padding: 20px;
+          padding-top: 60px;
+        }
+
+        .decals {
+          width: 150px;
+          bottom: 15px;
+          right: 15px;
+        }
+      }
+
+      /* About Section */
+      .about {
+        background-color: #ffffff;
+        min-height: 100vh;
+        padding: 80px 80px;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+
+      .about__container {
+        max-width: 1200px;
+        width: 100%;
+      }
+
+      .about__title {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(1.8rem, 4.5vw, 3.15rem);
+        font-weight: 500;
+        color: var(--color-teal);
+        letter-spacing: 0.02em;
+        margin-bottom: 30px;
+      }
+
+      .about__description {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(1rem, 1.8vw, 1.25rem);
+        font-weight: 400;
+        color: var(--color-teal);
+        line-height: 1.6;
+        max-width: 1000px;
+        margin-bottom: 60px;
+      }
+
+      .about__description--large {
+        font-size: clamp(1.3rem, 2.5vw, 1.75rem);
+        line-height: 1.7;
+        font-weight: 400;
+      }
+
+      /* Team Section */
+      .team {
+        display: flex;
+        gap: 60px;
+        flex-wrap: wrap;
+      }
+
+      .team__member {
+        display: flex;
+        gap: 30px;
+        flex: 1;
+        min-width: 400px;
+      }
+
+      .team__photo {
+        flex-shrink: 0;
+        width: 280px;
+        height: 380px;
+        overflow: hidden;
+        border-radius: 4px;
+      }
+
+      .team__photo img {
+        width: 100%;
+        height: auto;
+        min-height: 100%;
+        object-fit: cover;
+        object-position: center 15%;
+        transition: transform var(--md-duration-long) var(--md-ease-emphasized);
+      }
+
+      .team__member:hover .team__photo img {
+        transform: scale(1.03);
+      }
+
+      .team__photo img.photo-bystrova {
+        object-position: center 12%;
+      }
+
+      .team__info {
+        display: flex;
+        flex-direction: column;
+        padding-top: 10px;
+      }
+
+      .team__name {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: var(--color-teal);
+        margin-bottom: 5px;
+      }
+
+      .team__position {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1rem;
+        font-weight: 500;
+        color: var(--color-orange);
+        margin-bottom: 15px;
+        text-transform: lowercase;
+      }
+
+      .team__role {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.95rem;
+        font-weight: 400;
+        color: var(--color-teal);
+        line-height: 1.6;
+        font-style: italic;
+      }
+
+      @media (max-width: 1200px) {
+        .team {
+          flex-direction: column;
+          gap: 50px;
+        }
+
+        .team__member {
+          min-width: auto;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .about {
+          padding: 60px 30px;
+        }
+
+        .team__member {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .team__photo {
+          width: 100%;
+          max-width: 280px;
+          height: 350px;
+        }
+
+        .about__description {
+          margin-bottom: 40px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .about {
+          padding: 40px 20px;
+        }
+
+        .team__photo {
+          height: 300px;
+        }
+
+        .team__name {
+          font-size: 1.25rem;
+        }
+      }
+
+      /* Stats Section */
+      .stats {
+        display: flex;
+        min-height: 100vh;
+        background-color: #ffffff;
+        overflow: hidden;
+      }
+
+      .stats__content {
+        flex: 1;
+        padding: 80px;
+        padding-left: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+      }
+
+      .stats__highlight {
+        padding-left: 80px;
+        margin-bottom: 50px;
+        max-width: 750px;
+      }
+
+      .stats__highlight-text {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: var(--color-teal);
+        line-height: 1.6;
+        margin-bottom: 25px;
+      }
+
+      .stats__highlight-text:last-child {
+        margin-bottom: 0;
+      }
+
+      .stats__number {
+        font-size: 3rem;
+        font-weight: 700;
+        font-style: italic;
+        color: var(--color-orange);
+      }
+
+      .stats__clients {
+        max-width: 600px;
+        padding-left: 80px;
+      }
+
+      .stats__clients-text {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: var(--color-teal);
+        line-height: 1.6;
+        margin-bottom: 25px;
+      }
+
+      .stats__partners {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: var(--color-teal);
+        line-height: 1.6;
+      }
+
+      .stats__image {
+        flex: 1;
+        min-height: 100%;
+        position: relative;
+      }
+
+      .stats__image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+
+      @media (max-width: 1200px) {
+        .stats {
+          flex-direction: column;
+        }
+
+        .stats__content {
+          padding: 60px 50px;
+          padding-left: 0;
+        }
+
+        .stats__highlight {
+          padding-left: 50px;
+        }
+
+        .stats__clients {
+          padding-left: 50px;
+        }
+
+        .stats__image {
+          min-height: 500px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .stats__content {
+          padding: 40px 30px;
+          padding-left: 0;
+        }
+
+        .stats__highlight {
+          padding-left: 30px;
+          margin-bottom: 40px;
+        }
+
+        .stats__clients {
+          padding-left: 30px;
+        }
+
+        .stats__highlight-text {
+          font-size: 1.25rem;
+        }
+
+        .stats__number {
+          font-size: 2.25rem;
+        }
+
+        .stats__clients-text,
+        .stats__partners {
+          font-size: 1.25rem;
+        }
+
+        .stats__image {
+          min-height: 400px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .stats__content {
+          padding: 30px 20px;
+          padding-left: 0;
+        }
+
+        .stats__highlight {
+          padding-left: 20px;
+        }
+
+        .stats__clients {
+          padding-left: 20px;
+        }
+
+        .stats__highlight-text {
+          font-size: 1.1rem;
+        }
+
+        .stats__number {
+          font-size: 2rem;
+        }
+
+        .stats__image {
+          min-height: 300px;
+        }
+      }
+
+      /* Services Section */
+      .services {
+        position: relative;
+        background-color: var(--color-teal);
+        min-height: 100vh;
+        padding: 80px;
+        overflow: hidden;
+      }
+
+      .services::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+          );
+        background-size: 15px 15px;
+        pointer-events: none;
+      }
+
+      .services__container {
+        position: relative;
+        z-index: 1;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .services__title {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(1.6rem, 4vw, 2.8rem);
+        font-weight: 600;
+        color: #ffffff;
+        letter-spacing: 0.02em;
+        margin-bottom: 80px;
+        max-width: 900px;
+        line-height: 1.2;
+      }
+
+      .services__grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 50px 40px;
+      }
+
+      .service-card {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .service-card__title {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: var(--color-orange);
+        line-height: 1.3;
+        margin-bottom: 5px;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.25);
+      }
+
+      .service-card__description {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.95rem;
+        font-weight: 400;
+        font-style: italic;
+        color: #ffffff;
+        line-height: 1.5;
+      }
+
+      @media (max-width: 1200px) {
+        .services {
+          padding: 60px 50px;
+        }
+
+        .services__grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 40px 50px;
+        }
+
+        .services__title {
+          margin-bottom: 60px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .services {
+          padding: 50px 30px;
+        }
+
+        .services__grid {
+          grid-template-columns: 1fr;
+          gap: 35px;
+        }
+
+        .services__title {
+          margin-bottom: 50px;
+        }
+
+        .service-card__title {
+          font-size: 1.15rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .services {
+          padding: 40px 20px;
+        }
+
+        .services__title {
+          margin-bottom: 40px;
+        }
+
+        .service-card__title {
+          font-size: 1.1rem;
+        }
+
+        .service-card__description {
+          font-size: 0.9rem;
+        }
+      }
+
+      /* Process Section */
+      .process {
+        display: flex;
+        min-height: 100vh;
+        overflow: hidden;
+      }
+
+      .process__content {
+        flex: 1;
+        background-color: #ffffff;
+        padding: 80px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .process__title {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(1.8rem, 4vw, 2.8rem);
+        font-weight: 600;
+        color: var(--color-teal);
+        letter-spacing: 0.02em;
+        margin-bottom: 50px;
+        line-height: 1.2;
+      }
+
+      .process__steps {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        padding-left: 40px;
+      }
+
+      .process__steps::before {
+        content: "";
+        position: absolute;
+        left: 6px;
+        top: 12px;
+        bottom: 0;
+        width: 4px;
+        background-color: var(--color-teal);
+        box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.08);
+      }
+
+      .process__step {
+        position: relative;
+        padding-bottom: 30px;
+      }
+
+      .process__step:last-child {
+        padding-bottom: 0;
+      }
+
+      .process__step::before {
+        content: "";
+        position: absolute;
+        left: -41px;
+        top: 5px;
+        width: 18px;
+        height: 18px;
+        background-color: var(--color-teal);
+        border-radius: 50%;
+        z-index: 2;
+        box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.08);
+      }
+
+      .process__step:last-child::before {
+        box-shadow: 0 0 0 8px rgba(26, 90, 95, 0.2),
+          3px 3px 8px rgba(0, 0, 0, 0.08);
+      }
+
+      .process__step:last-child::after {
+        content: "";
+        position: absolute;
+        left: -40px;
+        top: 19px;
+        bottom: -30px;
+        width: 20px;
+        background-color: #ffffff;
+        z-index: 1;
+      }
+
+      .process__step-text {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.05rem;
+        font-weight: 400;
+        color: var(--color-teal);
+        line-height: 1.6;
+      }
+
+      .process__step-text strong {
+        font-weight: 700;
+      }
+
+      .process__image {
+        flex: 1;
+        position: relative;
+        background-size: cover;
+        background-position: center;
+      }
+
+      @media (max-width: 1200px) {
+        .process {
+          flex-direction: column;
+        }
+
+        .process__content {
+          padding: 60px 50px;
+        }
+
+        .process__image {
+          min-height: 500px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .process__content {
+          padding: 40px 30px;
+        }
+
+        .process__title {
+          margin-bottom: 40px;
+        }
+
+        .process__steps {
+          padding-left: 38px;
+        }
+
+        .process__step::before {
+          left: -35px;
+          width: 16px;
+          height: 16px;
+        }
+
+        .process__step:last-child::before {
+          box-shadow: 0 0 0 6px rgba(26, 90, 95, 0.2),
+            3px 3px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .process__steps::before {
+          left: 6px;
+        }
+
+        .process__step {
+          padding-bottom: 25px;
+        }
+
+        .process__image {
+          min-height: 400px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .process__content {
+          padding: 30px 20px;
+        }
+
+        .process__steps {
+          padding-left: 35px;
+        }
+
+        .process__step::before {
+          left: -32px;
+          width: 14px;
+          height: 14px;
+        }
+
+        .process__step:last-child::before {
+          box-shadow: 0 0 0 5px rgba(26, 90, 95, 0.2);
+        }
+
+        .process__steps::before {
+          left: 8px;
+        }
+
+        .process__step-text {
+          font-size: 0.95rem;
+        }
+      }
+
+      /* Why Us Section */
+      .why-us {
+        position: relative;
+        background-color: var(--color-teal);
+        min-height: 100vh;
+        padding: 80px;
+        overflow: hidden;
+      }
+
+      .why-us::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+          );
+        background-size: 15px 15px;
+        pointer-events: none;
+      }
+
+      .why-us__container {
+        position: relative;
+        z-index: 1;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .why-us__title {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(1.8rem, 4vw, 2.8rem);
+        font-weight: 600;
+        color: #ffffff;
+        letter-spacing: 0.02em;
+        margin-bottom: 80px;
+        line-height: 1.2;
+      }
+
+      .why-us__grid {
+        display: grid;
+        grid-template-columns: 1fr 1px 1fr;
+        gap: 60px 80px;
+      }
+
+      .why-us__divider {
+        background-color: rgba(255, 255, 255, 0.3);
+        grid-row: span 2;
+      }
+
+      .why-us__item {
+        display: flex;
+        gap: 20px;
+      }
+
+      .why-us__number {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(5rem, 10vw, 8rem);
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.15);
+        line-height: 0.85;
+        flex-shrink: 0;
+        width: 0.65em;
+        text-align: center;
+      }
+
+      .why-us__text {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+        font-weight: 400;
+        color: #ffffff;
+        line-height: 1.6;
+        padding-top: 10px;
+      }
+
+      @media (max-width: 1024px) {
+        .why-us {
+          padding: 60px 50px;
+        }
+
+        .why-us__title {
+          margin-bottom: 60px;
+        }
+
+        .why-us__grid {
+          gap: 50px 60px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .why-us {
+          padding: 50px 30px;
+        }
+
+        .why-us__grid {
+          /* На мобильных делаем вертикальную колонку и переупорядочиваем пункты 1–4 */
+          display: flex;
+          flex-direction: column;
+          gap: 40px;
+        }
+
+        .why-us__divider {
+          display: none;
+        }
+
+        /* Порядок элементов на мобильных: 1, 2, 3, 4 (DOM: 1, divider, 3, 2, 4) */
+        .why-us__item:nth-child(1) {
+          order: 1;
+        }
+
+        .why-us__item:nth-child(4) {
+          order: 2;
+        }
+
+        .why-us__item:nth-child(3) {
+          order: 3;
+        }
+
+        .why-us__item:nth-child(5) {
+          order: 4;
+        }
+
+        .why-us__title {
+          margin-bottom: 50px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .why-us {
+          padding: 40px 20px;
+        }
+
+        .why-us__grid {
+          gap: 35px;
+        }
+
+        .why-us__number {
+          font-size: 3.5rem;
+        }
+
+        .why-us__text {
+          font-size: 0.95rem;
+        }
+      }
+
+      /* Works Carousel Section */
+      .works {
+        background-color: #ffffff;
+        min-height: 100vh;
+        padding: 80px 0;
+        overflow: hidden;
+      }
+
+      .works__container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 80px;
+      }
+
+      .works__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 50px;
+      }
+
+      .works__title {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(1.8rem, 4.5vw, 3.15rem);
+        font-weight: 500;
+        color: var(--color-teal);
+        letter-spacing: 0.08em;
+      }
+
+      .works__nav {
+        display: flex;
+        gap: 12px;
+      }
+
+      .works__nav-btn {
+        width: 56px;
+        height: 56px;
+        border: 2px solid var(--color-teal);
+        background: transparent;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all var(--md-duration-medium) var(--md-ease-emphasized);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .works__nav-btn::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: var(--color-teal);
+        border-radius: 50%;
+        transform: scale(0);
+        transition: transform var(--md-duration-medium)
+          var(--md-ease-emphasized);
+      }
+
+      .works__nav-btn:hover::before {
+        transform: scale(1);
+      }
+
+      .works__nav-btn:active {
+        transform: scale(0.9);
+      }
+
+      .works__nav-btn svg {
+        width: 24px;
+        height: 24px;
+        color: var(--color-teal);
+        position: relative;
+        z-index: 1;
+        transition: color var(--md-duration-short) var(--md-ease-standard),
+          transform var(--md-duration-short) var(--md-ease-standard);
+      }
+
+      .works__nav-btn:hover svg {
+        color: #ffffff;
+      }
+
+      .works__nav-btn:active svg {
+        transform: scale(0.85);
+      }
+
+      .works__nav-btn--prev svg {
+        transform: rotate(180deg);
+      }
+
+      .works__nav-btn--prev:hover svg {
+        transform: rotate(180deg);
+      }
+
+      .works__nav-btn--prev:active svg {
+        transform: rotate(180deg) scale(0.85);
+      }
+
+      .works__carousel-wrapper {
+        position: relative;
+        margin: 0 -80px;
+        padding: 0 80px;
+      }
+
+      .works__carousel {
+        display: flex;
+        transition: transform var(--md-duration-long) var(--md-ease-emphasized);
+        will-change: transform;
+      }
+
+      .works__slide {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0 40px;
+        box-sizing: border-box;
+      }
+
+      .work-card {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 50px;
+        align-items: start;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      .work-card__image {
+        width: 100%;
+        height: 320px;
+        overflow: hidden;
+        border-radius: 6px;
+        flex-shrink: 0;
+      }
+
+      .work-card__image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform var(--md-duration-long) var(--md-ease-emphasized);
+      }
+
+      .work-card:hover .work-card__image img {
+        transform: scale(1.03);
+      }
+
+      .work-card__content {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .work-card__title {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.35rem;
+        font-weight: 600;
+        color: var(--color-teal);
+        line-height: 1.35;
+        margin-bottom: 20px;
+      }
+
+      .work-card__description {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.95rem;
+        font-weight: 400;
+        color: var(--color-teal);
+        line-height: 1.7;
+        text-align: justify;
+      }
+
+      /* Carousel dots indicator */
+      .works__dots {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 50px;
+      }
+
+      .works__dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: rgba(26, 90, 95, 0.25);
+        border: none;
+        cursor: pointer;
+        transition: all var(--md-duration-medium) var(--md-ease-emphasized);
+        padding: 0;
+      }
+
+      .works__dot:hover {
+        background: rgba(26, 90, 95, 0.5);
+      }
+
+      .works__dot.active {
+        background: var(--color-teal);
+        transform: scale(1.2);
+      }
+
+      @media (max-width: 1200px) {
+        .works {
+          padding: 60px 0;
+        }
+
+        .works__container {
+          padding: 0 50px;
+        }
+
+        .works__carousel-wrapper {
+          margin: 0 -50px;
+          padding: 0 50px;
+        }
+
+        .works__slide {
+          padding: 0 30px;
+        }
+
+        .work-card {
+          gap: 40px;
+        }
+
+        .works__header {
+          margin-bottom: 40px;
+        }
+      }
+
+      @media (max-width: 900px) {
+        .work-card {
+          grid-template-columns: 1fr;
+          gap: 25px;
+          max-width: 600px;
+        }
+
+        .work-card__image {
+          height: 280px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .works {
+          padding: 50px 0;
+        }
+
+        .works__container {
+          padding: 0 30px;
+        }
+
+        .works__carousel-wrapper {
+          margin: 0 -30px;
+          padding: 0 30px;
+        }
+
+        .works__header {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 25px;
+          margin-bottom: 35px;
+        }
+
+        .works__nav-btn {
+          width: 48px;
+          height: 48px;
+        }
+
+        .works__nav-btn svg {
+          width: 20px;
+          height: 20px;
+        }
+
+        .works__slide {
+          padding: 0 15px;
+        }
+
+        .work-card__image {
+          height: 240px;
+        }
+
+        .work-card__title {
+          font-size: 1.15rem;
+          margin-bottom: 15px;
+        }
+
+        .work-card__description {
+          font-size: 0.9rem;
+        }
+
+        .works__dots {
+          margin-top: 35px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .works {
+          padding: 40px 0;
+        }
+
+        .works__container {
+          padding: 0 20px;
+        }
+
+        .works__carousel-wrapper {
+          margin: 0 -20px;
+          padding: 0 20px;
+        }
+
+        .works__nav-btn {
+          width: 44px;
+          height: 44px;
+        }
+
+        .works__slide {
+          padding: 0 10px;
+        }
+
+        .work-card__image {
+          height: 200px;
+        }
+
+        .work-card__title {
+          font-size: 1.05rem;
+        }
+
+        .work-card__description {
+          font-size: 0.85rem;
+        }
+
+        .works__dots {
+          margin-top: 30px;
+          gap: 8px;
+        }
+
+        .works__dot {
+          width: 8px;
+          height: 8px;
+        }
+      }
+
+      /* Contact Section */
+      .contact {
+        background-color: #ffffff;
+        padding: 40px 80px 180px;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .contact__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 80px;
+      }
+
+      .contact__decals {
+        width: 120px;
+        height: auto;
+      }
+
+      /* Animated waves using sprite */
+      .waves-container,
+      .contact__waves {
+        position: absolute;
+        bottom: 120px;
+        right: 40px;
+        width: 450px;
+        height: auto;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        opacity: 0.9;
+        overflow: visible;
+        pointer-events: none;
+      }
+
+      .contact__waves {
+        bottom: 180px;
+      }
+
+      .wave-line {
+        height: 50px;
+        background-image: url("assets/wave-sprite.png");
+        background-repeat: repeat-x;
+        background-size: auto 100%;
+        will-change: transform;
+
+        /* Ограничиваем повторения - ширина спрайта ~150px, 3 повторения = 450px */
+      }
+
+      /* Разная ширина для каждой линии - 2-4 повторения */
+      .wave-line--1 {
+        width: 300px; /* ~2 повторения */
+      }
+      .wave-line--2 {
+        width: 450px; /* ~3 повторения */
+      }
+      .wave-line--3 {
+        width: 380px; /* ~2.5 повторения */
+      }
+      .wave-line--4 {
+        width: 520px; /* ~3.5 повторения */
+      }
+
+      @media (max-width: 1024px) {
+        .waves-container,
+        .contact__waves {
+          width: 350px;
+          right: 30px;
+          bottom: 100px;
+          gap: 10px;
+        }
+
+        .contact__waves {
+          bottom: 150px;
+        }
+
+        .wave-line {
+          height: 40px;
+        }
+
+        .wave-line--1 {
+          width: 240px;
+        }
+        .wave-line--2 {
+          width: 350px;
+        }
+        .wave-line--3 {
+          width: 300px;
+        }
+        .wave-line--4 {
+          width: 400px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .waves-container,
+        .contact__waves {
+          width: 280px;
+          right: 20px;
+          bottom: 70px;
+          gap: 8px;
+        }
+
+        .contact__waves {
+          bottom: 120px;
+        }
+
+        .wave-line {
+          height: 30px;
+        }
+
+        .wave-line--1 {
+          width: 180px;
+        }
+        .wave-line--2 {
+          width: 280px;
+        }
+        .wave-line--3 {
+          width: 220px;
+        }
+        .wave-line--4 {
+          width: 300px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .waves-container,
+        .contact__waves {
+          width: 200px;
+          right: 15px;
+          bottom: 50px;
+          gap: 6px;
+        }
+
+        .contact__waves {
+          bottom: 100px;
+        }
+
+        .wave-line {
+          height: 25px;
+        }
+
+        .wave-line--1 {
+          width: 130px;
+        }
+        .wave-line--2 {
+          width: 200px;
+        }
+        .wave-line--3 {
+          width: 160px;
+        }
+        .wave-line--4 {
+          width: 220px;
+        }
+      }
+
+      .contact__portfolio-text {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1rem;
+        font-weight: 400;
+        font-style: italic;
+        color: var(--color-teal);
+      }
+
+      .contact__content {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        max-width: 700px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .contact__title {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(2.5rem, 6vw, 4rem);
+        font-weight: 700;
+        font-style: italic;
+        color: var(--color-teal);
+        line-height: 1.1;
+        margin-bottom: 40px;
+      }
+
+      .contact__info {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .contact__phone,
+      .contact__email,
+      .contact__podcast {
+        font-family: "Montserrat", sans-serif;
+        font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+        font-weight: 400;
+        color: var(--color-teal);
+        text-decoration: none;
+        position: relative;
+        display: inline-block;
+        width: fit-content;
+        transition: color var(--md-duration-short) var(--md-ease-standard),
+          transform var(--md-duration-medium) var(--md-ease-emphasized);
+      }
+
+      .contact__podcast {
+        margin-top: 15px;
+        font-style: italic;
+      }
+
+      .contact__phone::after,
+      .contact__email::after,
+      .contact__podcast::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background: var(--color-orange);
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform var(--md-duration-medium)
+          var(--md-ease-emphasized);
+      }
+
+      .contact__phone:hover,
+      .contact__email:hover,
+      .contact__podcast:hover {
+        color: var(--color-orange);
+      }
+
+      .contact__phone:hover::after,
+      .contact__podcast:hover::after,
+      .contact__email:hover::after {
+        transform: scaleX(1);
+        transform-origin: left;
+      }
+
+      .contact__footer {
+        position: absolute;
+        bottom: 80px;
+        left: 80px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .contact__handle {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.25rem;
+        font-weight: 500;
+        color: var(--color-teal);
+      }
+
+      .contact__socials {
+        display: flex;
+        gap: 10px;
+      }
+
+      .contact__social-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        color: var(--color-teal);
+        background: transparent;
+        border-radius: 50%;
+        position: relative;
+        transition: transform var(--md-duration-medium)
+            var(--md-ease-emphasized),
+          color var(--md-duration-short) var(--md-ease-standard);
+      }
+
+      .contact__social-link::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 50%;
+        background: var(--color-teal);
+        opacity: 0;
+        transform: scale(0.5);
+        transition: opacity var(--md-duration-medium) var(--md-ease-emphasized),
+          transform var(--md-duration-medium) var(--md-ease-emphasized);
+      }
+
+      .contact__social-link:hover {
+        color: #ffffff;
+        transform: scale(1.1);
+      }
+
+      .contact__social-link:hover::before {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      .contact__social-link:active {
+        transform: scale(0.95);
+      }
+
+      .contact__social-link svg {
+        width: 26px;
+        height: 26px;
+        position: relative;
+        z-index: 1;
+      }
+
+      @media (max-width: 1024px) {
+        .contact {
+          padding: 40px 50px 160px;
+        }
+
+        .contact__header {
+          margin-bottom: 60px;
+        }
+
+        .contact__footer {
+          bottom: 60px;
+          left: 50px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .contact {
+          padding: 30px 30px 140px;
+        }
+
+        .contact__header {
+          margin-bottom: 50px;
+        }
+
+        .contact__decals {
+          width: 80px;
+        }
+
+        .contact__portfolio-text {
+          font-size: 0.9rem;
+        }
+
+        .contact__footer {
+          bottom: 40px;
+          left: 30px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .contact {
+          padding: 20px 20px 130px;
+        }
+
+        .contact__header {
+          margin-bottom: 40px;
+        }
+
+        .contact__decals {
+          width: 60px;
+        }
+
+        .contact__portfolio-text {
+          font-size: 0.8rem;
+        }
+
+        .contact__title {
+          margin-bottom: 30px;
+        }
+
+        .contact__footer {
+          bottom: 30px;
+          left: 20px;
+        }
+
+        .contact__handle {
+          font-size: 1.1rem;
+        }
+
+        .contact__social-link {
+          width: 42px;
+          height: 42px;
+        }
+
+        .contact__social-link svg {
+          width: 22px;
+          height: 22px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="nav">
+      <ul class="nav__list">
+        <li><a href="#about" class="nav__link">О нас</a></li>
+        <li><a href="#services" class="nav__link">Услуги</a></li>
+        <li><a href="#projects" class="nav__link">Проекты</a></li>
+        <li><a href="#contact" class="nav__link">Контакты</a></li>
+      </ul>
+
+      <!-- Mobile burger button -->
+      <button class="nav__burger" id="navBurger" aria-label="Меню">
+        <span class="nav__burger-line"></span>
+        <span class="nav__burger-line"></span>
+        <span class="nav__burger-line"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu overlay -->
+    <div class="nav__overlay" id="navOverlay"></div>
+
+    <!-- Mobile menu panel -->
+    <div class="nav__mobile-menu" id="navMobileMenu">
+      <button
+        class="nav__mobile-close"
+        id="navMobileClose"
+        aria-label="Закрыть меню"
+      >
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <ul class="nav__mobile-list">
+        <li><a href="#about" class="nav__mobile-link">О нас</a></li>
+        <li><a href="#services" class="nav__mobile-link">Услуги</a></li>
+        <li><a href="#projects" class="nav__mobile-link">Проекты</a></li>
+        <li><a href="#contact" class="nav__mobile-link">Контакты</a></li>
+      </ul>
+    </div>
+
+    <section class="hero" id="hero">
+      <div class="logo">
+        <h1 class="title">
+          <span class="title-line"
+            ><span class="text-orange">ГРАЖДАН</span
+            ><span class="text-light">СКАЯ</span></span
+          >
+          <span class="title-line"
+            ><span class="text-light">ИНЖЕНЕРИЯ</span></span
+          >
+        </h1>
+        <p class="subtitle">бюро исследований</p>
+        <p class="hero__tagline">
+          Исследования для больших<br />и малых городов
+        </p>
+      </div>
+
+      <!-- Animated waves - Hero -->
+      <div class="waves-container" id="heroWaves">
+        <div class="wave-line wave-line--1"></div>
+        <div class="wave-line wave-line--2"></div>
+        <div class="wave-line wave-line--3"></div>
+        <div class="wave-line wave-line--4"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="about__container">
+        <p class="about__description about__description--large">
+          Бюро исследований, которое специализируется на социологических методах
+          работы с городским пространством и городскими сообществами. Мы
+          предлагаем индивидуальный подход, адаптирующийся под конкретные задачи
+          наших заказчиков. Наша экспертиза позволяет упаковывать
+          исследовательские инсайты в проектные гайдлайны
+        </p>
+
+        <div class="team">
+          <div class="team__member">
+            <div class="team__photo">
+              <img
+                src="assets/person-ivanov.jpg"
+                alt="Пётр Иванов"
+                loading="lazy"
+              />
+            </div>
+            <div class="team__info">
+              <h3 class="team__name">Пётр Иванов</h3>
+              <p class="team__position">партнёр бюро</p>
+              <p class="team__role">
+                социолог города, урбанист, редактор телеграм-канала «Урбанизм
+                как смысл жизни», сооcнователь школы урбанистики и городских
+                исследований «Города», приглашённый преподаватель РАНХиГС,
+                ТюмГУ, МГПУ и Urban Hub
+              </p>
+            </div>
+          </div>
+
+          <div class="team__member">
+            <div class="team__photo">
+              <img
+                src="assets/person-bystrova.jpg"
+                alt="Мария Быстрова"
+                class="photo-bystrova"
+                loading="lazy"
+              />
+            </div>
+            <div class="team__info">
+              <h3 class="team__name">Мария Быстрова</h3>
+              <p class="team__position">партнёр бюро</p>
+              <p class="team__role">
+                городская исследовательница, сооcнователь школы урбанистики и
+                городских исследований «Города», автор телеграм-канала
+                «Профессиональная горожанка»
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+      <div class="stats__content">
+        <div class="stats__highlight">
+          <p class="stats__highlight-text">
+            <span class="stats__number">7</span> лет на рынке социологических
+            исследований в урбанистике
+          </p>
+          <p class="stats__highlight-text">
+            Более <span class="stats__number">60</span> проектов в
+            <span class="stats__number">22</span> регионах России, а также в
+            Казахстане
+          </p>
+        </div>
+
+        <div class="stats__clients">
+          <p class="stats__clients-text">
+            Среди наших клиентов: архитектурные бюро, институты развития,
+            некоммерческие организации, девелоперы, отраслевые ассоциации,
+            крупные корпорации и представители креативных индустрий
+          </p>
+          <p class="stats__partners">
+            Мы сотрудничали с Wowhaus, КБ «Стрелка», Агентством стратегических
+            инициатив, EdArchitects, АНО РГП «Институт города», Музейным центром
+            «Площадь Мира», СМ.СИТИ, фондом «Добрый город Петербург» и многими
+            другими
+          </p>
+        </div>
+      </div>
+
+      <div class="stats__image">
+        <img
+          src="assets/picture-city-1.png"
+          alt="Городской пейзаж с людьми"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="services__container">
+        <h2 class="services__title">
+          С КАКИМИ ЗАДАЧАМИ ВЫ МОЖЕТЕ К НАМ ОБРАТИТЬСЯ?
+        </h2>
+
+        <div class="services__grid">
+          <div class="service-card">
+            <h3 class="service-card__title">
+              Комплексные или отраслевые исследования
+            </h3>
+            <p class="service-card__description">
+              для разработки мастер-планов
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">
+              Исследования пользовательского опыта
+            </h3>
+            <p class="service-card__description">
+              для некоммерческих организаций
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">
+              Исследования для разработки сценариев
+            </h3>
+            <p class="service-card__description">
+              соучаствующего проектирования в нестандартных ситуациях
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">Социокультурные исследования</h3>
+            <p class="service-card__description">
+              для разработки заявок на конкурс малых городов и исторических
+              поселений
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">Предпроектные исследования</h3>
+            <p class="service-card__description">
+              для благоустройства общественных пространств
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">RND</h3>
+            <p class="service-card__description">
+              в сфере креативных индустрий и современного искусства
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">RND</h3>
+            <p class="service-card__description">
+              в сфере корпоративной социальной ответственности и ESG
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">
+              Исследования и социокультурное программирование
+            </h3>
+            <p class="service-card__description">для культурных институций</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+      <div class="process__content">
+        <h2 class="process__title">КАК ВЫСТРАИВАЕМ РАБОТУ?</h2>
+
+        <div class="process__steps">
+          <div class="process__step">
+            <p class="process__step-text">
+              <strong>Встречаемся</strong> или созваниваемся с вами и обсуждаем
+              ваше целеполагание и необходимость проведения исследования
+            </p>
+          </div>
+
+          <div class="process__step">
+            <p class="process__step-text">
+              <strong>Подбираем</strong> оптимальный первичный сценарий
+              исследования и набор методов
+            </p>
+          </div>
+
+          <div class="process__step">
+            <p class="process__step-text">
+              <strong>Отправляемся в поле</strong>, находясь с вами на связи
+            </p>
+          </div>
+
+          <div class="process__step">
+            <p class="process__step-text">
+              <strong>В формате «длинного стола» обсуждаем</strong> с вами
+              полевые инсайты после первой половины поля и при необходимости
+              корректируем сценарий исследования
+            </p>
+          </div>
+
+          <div class="process__step">
+            <p class="process__step-text">
+              <strong>Формируем исследовательский отчёт</strong> под ваши задачи
+              — тезисный и/или развёрнутый
+            </p>
+          </div>
+
+          <div class="process__step">
+            <p class="process__step-text">
+              <strong>Разрабатываем рекомендации</strong> на основании инсайтов
+              и собственной урбанистической экспертизы, если необходимо —
+              привлекаем сторонних экспертов из узких сфер
+            </p>
+          </div>
+
+          <div class="process__step">
+            <p class="process__step-text">
+              <strong>В формате семинара передаём вам результаты</strong>
+              исследования и рекомендации, подробно показываем, как
+              интегрировать их в вашу деятельность
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="process__image"
+        style="background-image: url('assets/picture-city-2.png')"
+      ></div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us">
+      <div class="why-us__container">
+        <h2 class="why-us__title">ПОЧЕМУ МЫ?</h2>
+
+        <div class="why-us__grid">
+          <div class="why-us__item">
+            <span class="why-us__number">1</span>
+            <p class="why-us__text">
+              Обладаем не только исследовательскими компетенциями, но также
+              уникальной урбанистической экспертизой, которая позволяет
+              превращать инсайты в продуманные проектные рекомендации
+            </p>
+          </div>
+
+          <div class="why-us__divider"></div>
+
+          <div class="why-us__item">
+            <span class="why-us__number">3</span>
+            <p class="why-us__text">
+              Мы не работаем в режиме конвейера, мы исследовательский бутик.
+              Каждый клиент важен для нас, и мы гарантируем индивидуальный
+              подход и глубокое погружение в волнующую вас проблематику
+            </p>
+          </div>
+
+          <div class="why-us__item">
+            <span class="why-us__number">2</span>
+            <p class="why-us__text">
+              Большой опыт и междисциплинарные знания помогают нам решать разные
+              практические задачи наших клиентов
+            </p>
+          </div>
+
+          <div class="why-us__item">
+            <span class="why-us__number">4</span>
+            <p class="why-us__text">
+              Мы вовлекаем вас в процесс исследования и разделяем радость
+              совместных открытий
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works Carousel Section -->
+    <section class="works" id="projects">
+      <div class="works__container">
+        <div class="works__header">
+          <h2 class="works__title">ПРИМЕРЫ РАБОТ</h2>
+          <div class="works__nav">
+            <button
+              class="works__nav-btn works__nav-btn--prev"
+              aria-label="Предыдущий проект"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+            <button
+              class="works__nav-btn works__nav-btn--next"
+              aria-label="Следующий проект"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="works__carousel-wrapper">
+          <div class="works__carousel" id="worksCarousel">
+            <!-- Slide 1 -->
+            <div class="works__slide">
+              <div class="work-card">
+                <div class="work-card__image">
+                  <img
+                    src="assets/work-example-1.jpg"
+                    alt="Проект новой школы в г. Карабаш"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="work-card__content">
+                  <h3 class="work-card__title">
+                    Проект новой школы в г. Карабаш по заказу бюро EdArchitects
+                  </h3>
+                  <p class="work-card__description">
+                    Бюро обратилось к нам с запросом о проведении исследования в
+                    г. Карабаше. Цель — понять, каким должен быть функционал
+                    новой школы помимо образовательного, исходя из актуальных
+                    потребностей города и горожан. Мы провели 20 глубинных
+                    интервью с местными чиновниками, бизнесменами, активистами,
+                    учителями, школьниками и другими стейкхолдерами процесса
+                    образования в городе и разработали рекомендации о
+                    функциональном наполнении будущей школы, а также стратегии
+                    привлечения персонала, используя собственные разработки на
+                    основании теории социального капитала
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="works__slide">
+              <div class="work-card">
+                <div class="work-card__image">
+                  <img
+                    src="assets/work-example-2.jpg"
+                    alt="PUBLAB — Лаборатория искусства города"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="work-card__content">
+                  <h3 class="work-card__title">
+                    PUBLAB — Лаборатория искусства города по заказу Музейного
+                    центра «Площадь Мира»
+                  </h3>
+                  <p class="work-card__description">
+                    Музейный центр обратился к нам с запросом об
+                    исследовательском сопровождении лабораторий современного
+                    искусства в Красноярске. Мы проводили фокус-группы в районах
+                    проведения лабораторий и рассказывали художникам об
+                    идентичности этих районов и их отношении к уличному
+                    искусству. Далее мы с помощью камер наблюдали территории
+                    размещения искусства до, во время и после появления объектов
+                    и проводили повторные фокус-группы с горожанами, чтобы
+                    понять, как они воспринимают объекты, созданные в рамках
+                    лабораторий. Результатом проекта стала сценарная модель для
+                    проведения лабораторий современного искусства
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="works__slide">
+              <div class="work-card">
+                <div class="work-card__image">
+                  <img
+                    src="assets/work-example-3.jpg"
+                    alt="Проект «У Воды»"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="work-card__content">
+                  <h3 class="work-card__title">
+                    Проект «У Воды» по заказу девелопера «Атомстройкомплекс» в
+                    г. Екатеринбург
+                  </h3>
+                  <p class="work-card__description">
+                    Компания обратилась к нам с запросом на исследование
+                    Шарташского лесного парка вокруг озера Шарташ, а также опыта
+                    создания жилых комплексов рядом с водными пространствами в
+                    Екатеринбурге для проектирования нового жилого комплекса в
+                    районе Изоплит. В качестве методов исследования мы
+                    использовали глубинные интервью, включённое наблюдение, а
+                    также наблюдение и уличные экспресс-интервью с жителями
+                    жилых комплексов. В результате исследования мы предоставили
+                    заказчику рекомендации о балансе функций дворов и
+                    общественных пространств у воды, а также о том, какие
+                    функции будут востребованы и уместны для общественного
+                    пространства конкретно на озере Шарташ вблизи проектируемого
+                    жилого комплекса
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="works__slide">
+              <div class="work-card">
+                <div class="work-card__image">
+                  <img
+                    src="assets/work-example-4.jpg"
+                    alt="Проект «Старшие: Мужской вопрос»"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="work-card__content">
+                  <h3 class="work-card__title">
+                    Проект «Старшие: Мужской вопрос» по заказу фонда «Добрый
+                    город Петербург»
+                  </h3>
+                  <p class="work-card__description">
+                    Фонд обратился к нам с таким запросом: изучить причины того,
+                    почему мужчины редко участвуют в проекте фонда «Старшие»,
+                    который направлен на социализацию и дополнительное
+                    образование петербуржцев серебряного возраста. Мы провели
+                    серию глубинных интервью с петербуржцами 50+ и выявили
+                    различные барьеры, которые мешают им вовлекаться в
+                    социальную активность. Помимо структурных проблем гендерной
+                    социализации были выявлены также проблемы, на которые фонд
+                    может повлиять, в частности, тематические направления
+                    предлагаемых активностей, а также визуальная репрезентация
+                    возрастных мужчин на сайте и в социальных сетях проекта
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="works__slide">
+              <div class="work-card">
+                <div class="work-card__image">
+                  <img
+                    src="assets/work-example-5.jpg"
+                    alt="Исследование корпоративной социальной политики"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="work-card__content">
+                  <h3 class="work-card__title">
+                    Исследование корпоративной социальной политики ПАО
+                    «Славнефть-Мегионнефтегаз» по заказу ЦСП «Платформа»
+                  </h3>
+                  <p class="work-card__description">
+                    Центр социального проектирования обратился к нам с тем,
+                    чтобы усилить своё исследование урбанистической экспертизой.
+                    Мы провели серию глубинных интервью с различными
+                    стейкхолдерами: сотрудниками компании, живущими в г.
+                    Мегионе, операторами культурных инициатив,
+                    предпринимателями, урбанистами и прочими людьми, являющимися
+                    либо провайдерами, либо реципиентами корпоративной
+                    социальной политики в городе. Мы выявили как перспективные
+                    направления корпоративной социальной политики в отношении
+                    городской среды в г. Мегионе, так и потенциальные линии
+                    сотрудничества корпорации и города, которые могут повысить
+                    эффективность вложения средств в городскую среду
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="works__slide">
+              <div class="work-card">
+                <div class="work-card__image">
+                  <img
+                    src="assets/work-example-6.jpg"
+                    alt="Участие в разработке заявок на конкурс малых городов"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="work-card__content">
+                  <h3 class="work-card__title">
+                    Участие в разработке заявок на конкурс малых городов и
+                    исторических поселений
+                  </h3>
+                  <p class="work-card__description">
+                    Мы не предлагаем разделы под ключ, но оказываем помощь на
+                    разных этапах. Наша помощь заключается в проведении
+                    глубинных интервью с горожанами и стейкхолдерами,
+                    экспертного сенсуса территории проектирования, а также
+                    проведения сессий по формированию культурного плана будущего
+                    пространства на раннем этапе разработки заявки и на её
+                    финализации. Также на основании выявленных нами структур
+                    идентичности города мы предлагаем архитекторам и
+                    планировщикам проектные решения, которые могут эффективно
+                    работать с идентичностью, а также являться инвестицией в
+                    локальное сообщество. За время нашей работы мы помогли 9
+                    городам победить: Усолье-Сибирское, Усть-Илимск, Тулун,
+                    Енисейск, Петровск-Забайкальский, Иланский,
+                    Железногорск-Илимский, Шимановск; а город Алзамай с нашей
+                    помощью победил дважды
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="works__dots">
+          <button
+            class="works__dot active"
+            data-slide="0"
+            aria-label="Слайд 1"
+          ></button>
+          <button
+            class="works__dot"
+            data-slide="1"
+            aria-label="Слайд 2"
+          ></button>
+          <button
+            class="works__dot"
+            data-slide="2"
+            aria-label="Слайд 3"
+          ></button>
+          <button
+            class="works__dot"
+            data-slide="3"
+            aria-label="Слайд 4"
+          ></button>
+          <button
+            class="works__dot"
+            data-slide="4"
+            aria-label="Слайд 5"
+          ></button>
+          <button
+            class="works__dot"
+            data-slide="5"
+            aria-label="Слайд 6"
+          ></button>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      (function () {
+        const carousel = document.getElementById("worksCarousel");
+        const slides = carousel.querySelectorAll(".works__slide");
+        const prevBtn = document.querySelector(".works__nav-btn--prev");
+        const nextBtn = document.querySelector(".works__nav-btn--next");
+        const dots = document.querySelectorAll(".works__dot");
+        const totalSlides = slides.length;
+        let currentSlide = 0;
+        let startX = 0;
+        let isDragging = false;
+
+        function updateCarousel() {
+          carousel.style.transform = `translateX(-${currentSlide * 100}%)`;
+          dots.forEach((dot, i) => {
+            dot.classList.toggle("active", i === currentSlide);
+          });
+        }
+
+        function goToSlide(index) {
+          currentSlide = ((index % totalSlides) + totalSlides) % totalSlides;
+          updateCarousel();
+        }
+
+        function nextSlide() {
+          goToSlide(currentSlide + 1);
+        }
+
+        function prevSlide() {
+          goToSlide(currentSlide - 1);
+        }
+
+        prevBtn.addEventListener("click", prevSlide);
+        nextBtn.addEventListener("click", nextSlide);
+
+        dots.forEach((dot) => {
+          dot.addEventListener("click", () => {
+            goToSlide(parseInt(dot.dataset.slide));
+          });
+        });
+
+        // Touch/swipe support for mobile
+        carousel.addEventListener(
+          "touchstart",
+          (e) => {
+            startX = e.touches[0].clientX;
+            isDragging = true;
+          },
+          { passive: true }
+        );
+
+        carousel.addEventListener(
+          "touchend",
+          (e) => {
+            if (!isDragging) return;
+            const endX = e.changedTouches[0].clientX;
+            const diff = startX - endX;
+            if (Math.abs(diff) > 50) {
+              if (diff > 0) {
+                nextSlide();
+              } else {
+                prevSlide();
+              }
+            }
+            isDragging = false;
+          },
+          { passive: true }
+        );
+
+        // Keyboard navigation
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "ArrowLeft") prevSlide();
+          if (e.key === "ArrowRight") nextSlide();
+        });
+      })();
+    </script>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="contact__header">
+        <img
+          src="assets/decals-contact.png"
+          alt="Декоративный элемент"
+          class="contact__decals"
+          aria-hidden="true"
+          aria-hidden="true"
+        />
+      </div>
+
+      <div class="contact__content">
+        <h2 class="contact__title">Давайте<br />обсудим проект</h2>
+
+        <div class="contact__info">
+          <a href="tel:+79268624079" class="contact__phone">+7 926 862 4079</a>
+          <a href="mailto:buro.gi@civitology.ru" class="contact__email"
+            >buro.gi@civitology.ru</a
+          >
+          <a
+            href="http://clck.ru/38XxmV"
+            class="contact__podcast"
+            target="_blank"
+            rel="noopener noreferrer"
+            >подкаст «Своего рода урбанисты»</a
+          >
+        </div>
+      </div>
+
+      <!-- Animated waves - Contact -->
+      <div class="contact__waves" id="contactWaves">
+        <div class="wave-line wave-line--1"></div>
+        <div class="wave-line wave-line--2"></div>
+        <div class="wave-line wave-line--3"></div>
+        <div class="wave-line wave-line--4"></div>
+      </div>
+
+      <div class="contact__footer">
+        <span class="contact__handle">@grazhdan_inz</span>
+        <div class="contact__socials">
+          <a
+            href="https://vk.com/grazhdan_inz"
+            class="contact__social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="ВКонтакте"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4 8.684 4 8.245c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.847 2.455 2.27 4.607 2.86 4.607.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.27-1.422 2.18-3.61 2.18-3.61.119-.254.322-.491.763-.491h1.744c.525 0 .644.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.475-.085.72-.576.72z"
+              />
+            </svg>
+          </a>
+          <a
+            href="https://t.me/grazhdan_inz"
+            class="contact__social-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Telegram"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Наверх">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M18 15l-6-6-6 6" />
+      </svg>
+    </button>
+
+    <script>
+      // Back to top button visibility
+      const backToTopBtn = document.getElementById("backToTop");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 500) {
+          backToTopBtn.classList.add("visible");
+        } else {
+          backToTopBtn.classList.remove("visible");
+        }
+      });
+
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        // Clear the hash from URL without triggering scroll
+        if (window.location.hash) {
+          history.pushState(
+            "",
+            document.title,
+            window.location.pathname + window.location.search
+          );
+        }
+      });
+
+      // Mobile menu
+      const navBurger = document.getElementById("navBurger");
+      const navOverlay = document.getElementById("navOverlay");
+      const navMobileMenu = document.getElementById("navMobileMenu");
+      const mobileLinks = document.querySelectorAll(".nav__mobile-link");
+
+      function toggleMobileMenu() {
+        navBurger.classList.toggle("active");
+        navOverlay.classList.toggle("active");
+        navMobileMenu.classList.toggle("active");
+        document.body.style.overflow = navMobileMenu.classList.contains(
+          "active"
+        )
+          ? "hidden"
+          : "";
+      }
+
+      function closeMobileMenu() {
+        navBurger.classList.remove("active");
+        navOverlay.classList.remove("active");
+        navMobileMenu.classList.remove("active");
+        document.body.style.overflow = "";
+      }
+
+      const navMobileClose = document.getElementById("navMobileClose");
+
+      navBurger.addEventListener("click", toggleMobileMenu);
+      navOverlay.addEventListener("click", closeMobileMenu);
+      navMobileClose.addEventListener("click", closeMobileMenu);
+
+      mobileLinks.forEach((link) => {
+        link.addEventListener("click", closeMobileMenu);
+      });
+
+      // Wave animation on scroll - both hero and contact sections
+      const heroWaves = document.querySelectorAll("#heroWaves .wave-line");
+      const contactWaves = document.querySelectorAll(
+        "#contactWaves .wave-line"
+      );
+      let ticking = false;
+
+      function updateWaves() {
+        const viewportWidth =
+          window.innerWidth || document.documentElement.clientWidth;
+        const isDesktop = viewportWidth >= 1024;
+        /* На десктопе движение делаем ещё более заметным */
+        const desktopMultiplier = isDesktop ? 3 : 1;
+
+        const scrollY = window.scrollY;
+        const maxScroll =
+          document.documentElement.scrollHeight - window.innerHeight;
+        const scrollProgress = scrollY / maxScroll;
+
+        // Hero waves - привязываем к высоте hero секции для более быстрой активации на ПК
+        const heroSection = document.getElementById("hero");
+        const heroHeight = heroSection
+          ? heroSection.offsetHeight
+          : window.innerHeight;
+        // Прогресс от 0 до 1 в пределах первых 2-х экранов (быстрее активируется)
+        const heroScrollProgress = Math.min(scrollY / (heroHeight * 1.5), 1);
+
+        // Начальные смещения для hero волн — разбросаны как contact волны
+        const heroStartOffsets = [40, -60, 80, -30];
+
+        // Hero waves - каждая линия в свою сторону, на десктопе движение заметно сильнее
+        heroWaves.forEach((wave, index) => {
+          const direction = index % 2 === 0 ? 1 : -1;
+          const speed = (30 + index * 15) * desktopMultiplier;
+          const offset =
+            heroStartOffsets[index] + heroScrollProgress * speed * direction;
+          wave.style.transform = `translateX(${offset}px)`;
+        });
+
+        // Contact waves - привязываем к позиции contact секции
+        const contactSection = document.getElementById("contact");
+        const contactRect = contactSection
+          ? contactSection.getBoundingClientRect()
+          : null;
+        // Прогресс от 0 до 1 когда contact секция приближается к viewport
+        let contactProgress = 0;
+        if (contactRect) {
+          const startTrigger = window.innerHeight * 1.5; // начать раньше
+          contactProgress = Math.max(
+            0,
+            Math.min(1, (startTrigger - contactRect.top) / startTrigger)
+          );
+        }
+
+        const contactStartOffsets = [10, -15, 20, -10];
+        contactWaves.forEach((wave, index) => {
+          const direction = index % 2 === 0 ? 1 : -1;
+          const speed = (40 + index * 20) * desktopMultiplier;
+          const offset =
+            contactStartOffsets[index] + contactProgress * speed * direction;
+          wave.style.transform = `translateX(${offset}px)`;
+        });
+
+        ticking = false;
+      }
+
+      window.addEventListener("scroll", () => {
+        if (!ticking) {
+          requestAnimationFrame(updateWaves);
+          ticking = true;
+        }
+      });
+
+      // Initial update
+      updateWaves();
+    </script>
+  </body>
+</html>
